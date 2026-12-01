@@ -2,53 +2,25 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-sans",
-});
+const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
 export const metadata: Metadata = {
-  title: "Zeeshan Ali Sayyed — Staff Mobile & SDK Engineer | AI Product Builder",
-  description:
-    "Staff Mobile & SDK Engineer with 10+ years scaling cross-platform mobile infrastructure (Android, iOS, Flutter, React Native, Cordova) to 30M+ MAU, and creator of HomeoAI.",
-  keywords: [
-    "Mobile SDK Engineer",
-    "Staff Mobile Engineer",
-    "Android Developer",
-    "Flutter Developer",
-    "React Native Developer",
-    "Cordova",
-    "Session Replay SDK",
-    "AI Product Builder",
-    "HomeoAI",
-  ],
+  metadataBase: new URL("https://zeeshanalisayyed.vercel.app"),
+  title: "Zeeshan Ali Sayyed | Staff Software Engineer, Mobile Platforms & Applied AI",
+  description: "Staff-level software engineer and technical leader with 10+ years building cross-platform mobile SDKs, developer platforms, and AI-enabled products. Experience across 100+ production apps and 30M+ MAU scale.",
+  keywords: ["Staff Software Engineer", "Lead Software Engineer", "Mobile Platform Engineer", "SDK Architect", "Android", "Kotlin", "Flutter", "React Native", "Applied AI", "AI Product Engineer", "Platform Engineering"],
   authors: [{ name: "Zeeshan Ali Sayyed" }],
   openGraph: {
-    title: "Zeeshan Ali Sayyed — Staff Mobile & SDK Engineer | AI Product Builder",
-    description:
-      "10+ years engineering cross-platform mobile SDKs across 6 platforms (30M+ MAU) and AI-powered products like HomeoAI.",
+    title: "Zeeshan Ali Sayyed | Staff Software Engineer",
+    description: "Mobile platform engineering, SDK architecture, technical leadership, and applied AI product development.",
     url: "https://zeeshanalisayyed.vercel.app",
-    siteName: "Zeeshan Ali Sayyed Portfolio",
+    siteName: "Zeeshan Ali Sayyed",
     locale: "en_US",
     type: "website",
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Zeeshan Ali Sayyed — Staff Mobile & SDK Engineer",
-    description: "Mobile SDK Architect (Android, iOS, Flutter, React Native, Cordova) & AI Product Builder.",
-  },
+  twitter: { card: "summary", title: "Zeeshan Ali Sayyed | Staff Software Engineer", description: "Mobile platforms, SDK architecture, technical leadership, and applied AI." },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-  return (
-    <html lang="en" className="dark">
-      <body className={`${inter.variable} font-sans bg-neutral-950 text-neutral-100 antialiased selection:bg-neutral-800 selection:text-white min-h-screen`}>
-        {children}
-      </body>
-    </html>
-  );
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return <html lang="en" className="dark"><body className={`${inter.variable} font-sans antialiased`}>{children}</body></html>;
 }

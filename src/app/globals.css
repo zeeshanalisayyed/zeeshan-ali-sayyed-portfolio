@@ -2,27 +2,21 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #090a0f;
-  --foreground: #ededed;
-}
-
-html {
-  color-scheme: dark;
-  scroll-behavior: smooth;
-}
-
+:root { color-scheme: dark; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
 body {
-  background-color: var(--background);
-  color: var(--foreground);
+  background: #090b0d;
+  color: #f4f5f2;
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   min-height: 100vh;
-  overflow-x: hidden;
 }
-
-::selection {
-  background: #38bdf8;
-  color: #090a0f;
+::selection { background: #a7f3d0; color: #090b0d; }
+.bg-grid {
+  background-image: linear-gradient(to right, rgba(255,255,255,.025) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,.025) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, black, transparent 80%);
 }
+.section-kicker { color: #9ca3af; font: 11px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .2em; text-transform: uppercase; }
+.section-title { margin-top: 10px; color: #f9fafb; font-size: clamp(1.7rem, 3.5vw, 2.45rem); font-weight: 600; letter-spacing: -.045em; line-height: 1.15; }
